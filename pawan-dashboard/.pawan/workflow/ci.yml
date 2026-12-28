@@ -1,5 +1,5 @@
 
-name: PulseOps - Podman CI Pipeline
+name: Pawan - Podman CI Pipeline
 
 on:
   push:
