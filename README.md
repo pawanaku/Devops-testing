@@ -2,7 +2,7 @@
 
 **A Real-Time Linux Infrastructure Monitoring Dashboard built with Python, Flask and Podman.**
 
-PulseOps is a lightweight DevOps monitoring application designed to monitor Linux server infrastructure through a centralized web dashboard.
+Pawan is a lightweight DevOps monitoring application designed to monitor Linux server infrastructure through a centralized web dashboard.
 
 ## 🚀 Features
 
